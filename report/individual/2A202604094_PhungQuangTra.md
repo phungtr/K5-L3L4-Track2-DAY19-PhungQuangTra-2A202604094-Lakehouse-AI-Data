@@ -6,7 +6,7 @@
 - MSSV: 2A202604094
 - Lớp: L3B
 - Repo bài nộp: https://github.com/phungtr/K5-L3L4-Track2-DAY19-PhungQuangTra-2A202604094-Lakehouse-AI-Data
-- Commit được nộp:
+- Commit được nộp: 8911c76
 - Python, hệ điều hành và phiên bản dependency thực tế: Python 3.12.10, Windows 11 Home, môi trường `.venv` cài từ `lab/config/requirements.txt` (numpy 2.0.2, pytest 8.4.2, pluggy 1.7.0).
 
 ## 2. Tóm tắt cách làm
